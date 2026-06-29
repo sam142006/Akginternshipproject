@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details — Shopora</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        Shopora<span class="logo-dot"></span>
+      </a>
+      <div class="nav-right">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="cart.html" class="cart-button">
+          🛒 Cart <span id="cart-count" class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="back-link-container">
+      <a href="index.html" class="back-btn">&larr; Back to Products</a>
+    </div>
+
+    <div id="loading" class="loading-spinner">
+      <div class="spinner"></div>
+      <p>Loading product details...</p>
+    </div>
+
+    <div id="product-detail-wrapper" style="display: none;">
+      <div class="product-detail-layout">
+        <div class="detail-gallery">
+          <div class="detail-main-img">
+            <img id="product-image" src="" alt="Product Image">
+          </div>
+          <div id="thumbnail-list" class="thumbnail-row"></div>
+        </div>
+
+        <div>
+          <div class="detail-meta-badges">
+            <span id="product-brand" class="badge badge-brand">Brand</span>
+            <span id="product-stock-tag" class="badge badge-stock">In Stock</span>
+          </div>
+          <h1 id="product-title" class="detail-title-text">Product Title</h1>
+          
+          <div class="detail-price-row">
+            <span id="product-price" class="detail-price-val">$0.00</span>
+            <span id="product-rating" style="font-weight: 700; color: #d97706;">⭐ 0.0</span>
+          </div>
+
+          <p id="product-description" class="detail-desc-text">Description...</p>
+
+          <div class="specs-box">
+            <div class="specs-title-head">Item Specifications</div>
+            <div id="product-specs-grid" class="specs-grid-items"></div>
+          </div>
+
+          <div class="action-row">
+            <input type="number" id="quantity" class="qty-input" value="1" min="1" max="99">
+            <button id="add-to-cart-btn" class="add-btn-main">Add to Cart</button>
+          </div>
+          <div id="toast-message" style="margin-top: 14px; color: #059669; font-weight: 700;" class="hidden">✓ Added to cart!</div>
+        </div>
+      </div>
+
+      <section id="reviews-section" class="reviews-container-block" style="display: none;">
+        <h3 class="reviews-head-title">Customer Reviews</h3>
+        <div id="reviews-grid" class="reviews-list-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Shopora Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="product.js"></script>
+</body>
+</html>

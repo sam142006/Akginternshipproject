@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopora — Online Store</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        Shopora<span class="logo-dot"></span>
+      </a>
+      <div class="nav-right">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="cart.html" class="cart-button">
+          🛒 Cart <span id="cart-count" class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-wrapper">
+      <div class="hero-card">
+        <div>
+          
+          <h1 class="hero-title">Everyday Lifestyle & Essentials</h1>
+          <p class="hero-subtitle">Discover handpicked quality products delivered right to your doorstep. Free delivery on orders over $50.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="catalog-header-bar">
+      <div class="search-field">
+        <span class="search-field-icon">🔍</span>
+        <input type="text" id="search-input" placeholder="Search products or brands...">
+      </div>
+
+      <div id="category-container" class="category-scroll-strip">
+        <button class="cat-btn active" data-category="all">All Items</button>
+      </div>
+    </div>
+
+    <div id="loading" class="loading-spinner">
+      <div class="spinner"></div>
+      <p>Loading products...</p>
+    </div>
+
+    <div id="product-container" class="product-grid"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Shopora Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
